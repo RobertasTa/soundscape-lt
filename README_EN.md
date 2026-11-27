@@ -10,8 +10,9 @@ This repository holds:
    project keeps for every language.
 2. **A step-by-step install guide in Lithuanian** with screenshots ([README.md](README.md)), because there was none.
 
-**Status (27 November 2026):** the translation is finished and is being tested; it will then be offered to the
-Soundscape maintainers. Until they enable the language, the app does not speak Lithuanian.
+**Status (27 November 2026):** the translation is finished and has been offered to the Soundscape maintainers as
+[pull request #1324](https://github.com/Scottish-Tech-Army/Soundscape-Android/pull/1324). Until they enable the
+language, the app does not speak Lithuanian.
 
 ## Thank you
 

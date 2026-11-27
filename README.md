@@ -10,9 +10,10 @@ Lietuvių kalbos programoje iki šiol nebuvo. Šioje saugykloje yra du dalykai:
 2. **Visas lietuviškas vertimas** – 1 697 tekstai, nuo mygtukų iki pagalbos puslapių ir vietų pavadinimų
    („Pėsčiųjų perėja“, „Autobusų stotelė“, „Laiptai“). Jis skirtas programos kūrėjams, kad įdėtų į programą.
 
-**Būsena (2026 m. lapkričio 27 d.):** vertimas baigtas, dabar jį bandome; tada pasiūlysime kūrėjams. Kol jie jo neįdėjo,
-programa lietuviškai dar nekalba – naudotis ja galima angliškai ar kita tau suprantama kalba. Kai lietuvių kalba
-atsiras, parašysime čia.
+**Būsena (2026 m. lapkričio 27 d.):** vertimas baigtas ir pasiūlytas kūrėjams –
+[siūlymas Nr. 1324](https://github.com/Scottish-Tech-Army/Soundscape-Android/pull/1324). Kol jie jo neįdėjo, programa
+lietuviškai dar nekalba – naudotis ja galima angliškai ar kita tau suprantama kalba. Kai lietuvių kalba atsiras,
+parašysime čia.
 
 *In English: [README_EN.md](README_EN.md)*
 

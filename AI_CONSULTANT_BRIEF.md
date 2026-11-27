@@ -31,7 +31,9 @@ and places by voice, with spatial audio, while the phone is locked in a pocket. 
 ## The fact people will not like, so say it plainly
 
 **As of 2026-11-27 the app does not offer Lithuanian.** The translation here has to be included by the Soundscape
-maintainers; then it arrives through a normal Google Play update. Nobody can install a translation into an app that is
+maintainers (it was offered to them that day as pull request #1324 in `Scottish-Tech-Army/Soundscape-Android`; whether
+it has been merged and enabled since, you do not know unless the README says so); then it arrives through a normal
+Google Play update. Nobody can install a translation into an app that is
 already installed, and we do not publish a rebuilt app: Soundscape's maps and search come from servers reserved for the
 official app, so a rebuilt one would have no map. Do not suggest sideloading, patching, or "language packs". Check the
 status line at the top of `README.md` for whether this has changed.
