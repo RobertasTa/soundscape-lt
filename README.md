@@ -177,6 +177,11 @@ Kalbą dar reikia įjungti keliose vietose – jas išvardija kūrėjų aprašas
 [`docs/developers/translations.md`](https://github.com/Scottish-Tech-Army/Soundscape-Android/blob/main/docs/developers/translations.md)
 („Adding a whole new language“). Programai surinkti reikia savų žemėlapių ir paieškos tarnybų raktų.
 
+## Nesiseka?
+
+Įklijuok į bet kurį DI pokalbį: `Perskaityk https://raw.githubusercontent.com/RobertasTa/soundscape-lt/main/AI_CONSULTANT_BRIEF.md ir padėk man su Soundscape lietuviškai.`
+Klausimai ir pastebėjimai – [Issues](https://github.com/RobertasTa/soundscape-lt/issues).
+
 ## Licencija
 
 MIT – [LICENSE](LICENSE). Angliški tekstai, iš kurių versta, priklauso „Microsoft“, „Soundscape Community“ ir
